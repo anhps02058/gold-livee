@@ -37,8 +37,7 @@ const server = http.createServer(async (req, res) => {
 
   if (u.pathname === "/api/prices") {
     try {
-      const q = u.searchParams.toString();
-      const data = await fetchJson(`${API}${q ? "?" + q : ""}`);
+      const data = await fetchJson(API);
       return send(res, 200, "application/json; charset=utf-8", JSON.stringify(data));
     } catch (e) {
       return send(res, 502, "application/json; charset=utf-8",
