@@ -1,0 +1,1 @@
+Gold Live. API trực tiếp: https://giavang.now/api/prices . Deploy Render: Root Directory = gold-live-app, Start Command = npm start.
