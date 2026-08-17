@@ -1,0 +1,7 @@
+{
+  "name": "gold-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Realtime Vietnamese gold price dashboard",
+  "scripts": {"start": "node server.js"}
+}
